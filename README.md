@@ -15,3 +15,5 @@ Hypothesis:
   (3) Body Parts: Non-cultural 
 
 Dataset: https://www.kaggle.com/datasets/google/tinyquickdraw?select=sketches
+
+Presentation Slides: https://www.kaggle.com/datasets/google/tinyquickdraw?select=sketches
